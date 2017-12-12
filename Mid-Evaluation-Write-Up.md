@@ -14,7 +14,7 @@ Note: Since my Exams are until 15th December 2017, I am unable to contribute in 
 
 ### PRs Submitted 
 * [PR #167](https://github.com/codeIIEST/Algorithms/pull/167) --- Closed Accidently.
-* [PR #172](https://github.com/codeIIEST/Algorithms/pull/172) --- Open.
+* [PR #172](https://github.com/codeIIEST/Algorithms/pull/172) --- Merged.
 
 ## Future Work
 * I'm going to work on more Cryptography algorithm like Railfence, Playfair, AES, DES, Blowfish etc.
