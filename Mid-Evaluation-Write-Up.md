@@ -4,7 +4,7 @@
 
 ## Contributions Until Today
 
-Note: Since my Exams are until 15th December 2017, I am unable to contribute in full fledge.
+Note: Since my Exams are from 15th December 2017, I am unable to contribute in full fledge.
 
 ### Issues Raised
   * An issue regarding adding Morse Decoder. [#166](https://github.com/codeIIEST/Algorithms/issues/166).
