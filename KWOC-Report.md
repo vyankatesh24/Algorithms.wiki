@@ -24,3 +24,5 @@ It was my very first experience of working with git, Github, and Open source con
 At first, I would like to thank KWoC and KOSS for this great initiative to make more students like us contribute to Open Source Projects. It has become very much easier for students to learn contribution in Open source projects through KWOC. It was an amazing experience and I'd also like to thank the mentor Prateek to guide us very well. 
 
 **_Thank You_**
+
+`Prateek: Thanks for the contribution. Had a great time working with you` 
